@@ -55,3 +55,13 @@ experimentLayout.innerHTML='';
  experimentLayout.append(notes);
 });
 energy();
+
+document.querySelectorAll('[data-video]').forEach(button=>{
+ button.addEventListener('click',()=>{
+  if(button.getAttribute('aria-pressed')==='true')return;
+  document.querySelectorAll('[data-video]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+  const player=document.getElementById('blog-video');
+  player.src=`https://www.youtube.com/embed/${button.dataset.video}`;
+  player.title=`Detail Control video — ${button.textContent}`;
+ });
+});

@@ -238,3 +238,9 @@
 .paper-links a{background:var(--teal);color:white;border-color:var(--teal)}
 .paper-links a:hover{filter:brightness(1.08)}
 .paper-links button:disabled{background:var(--soft);color:var(--muted);cursor:default;opacity:1}
+
+.video-player{max-width:800px;margin:24px auto 32px}
+.video-language{display:flex;justify-content:center;gap:8px;margin-bottom:12px}
+.video-language button{padding:8px 22px;font-size:15px}
+.video-language button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+.video-player iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#111}
